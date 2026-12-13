@@ -1,0 +1,17 @@
+# Swift Package Manager & Build Artifacts
+.build/
+.swiftpm/
+Packages/
+Package.resolved
+MacPerf.app/
+
+# macOS
+.DS_Store
+*.xcuserstate
+*.xcuserdata
+DerivedData/
+
+# Python (MCP Server)
+__pycache__/
+*.pyc
+.venv/

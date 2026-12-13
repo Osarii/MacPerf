@@ -1,0 +1,10 @@
+{
+  "mcpServers": {
+    "macperf": {
+      "command": "python3",
+      "args": [
+        "/Users/osariii/.gemini/antigravity/scratch/MacPerf/mcp-server/macperf_mcp.py"
+      ]
+    }
+  }
+}
